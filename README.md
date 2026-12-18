@@ -51,6 +51,20 @@ Rekaman langsung dari bot Itsuki, dibagikan sebagai GIF agar dapat diputar langs
 
 ---
 
+## 📦 Instalasi</p>
+
+```bash
+npm install reindiandikarc-baileys@rc
+```
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-7.0.0-rc13.2-brightgreen?style=flat-square&logo=npm&logoColor=ffffff" alt="Version" />
+  <img src="https://img.shields.io/npm/dt/reindiandikarc-baileys?style=flat-square&color=ff4d8d" alt="Downloads" />
+  <img src="https://img.shields.io/npm/license/reindiandikarc-baileys?style=flat-square&color=22d3ee" alt="License" />
+</p>
+
+---
+
 ## 🚀 Project Unggulan
 
 <p align="center">
@@ -65,10 +79,20 @@ Rekaman langsung dari bot Itsuki, dibagikan sebagai GIF agar dapat diputar langs
 
 ---
 
+## ✨ Fitur Utama REIN BAILEYS
+
+- **Multi-Device API** – Full kompatibilitas dengan WhatsApp Multi-Device
+- **Session Persistence** – Simpan sesi WhatsApp dengan database lokal
+- **Rich Media Handling** – Dukung pesan teks, gambar, video, dokumen, stiker, dan livestream
+- **Channel Integration** – Deteksi follow channel secara otomatis
+- **Message Parsing** – Parse pesan dengan format konsisten (PN, LID, JID)
+
+---
+
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,javascript,typescript,git,github,vscode,npm,linux,sqlite,mongodb&theme=dark" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=nodejs,javascript,typescript,git,github,vscode,npm,linux,sqlite,mongodb&theme=gray&size=48" alt="Tech stack" />
 </p>
 
 ---
@@ -76,12 +100,12 @@ Rekaman langsung dari bot Itsuki, dibagikan sebagai GIF agar dapat diputar langs
 ## 📊 Statistik GitHub
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=reindiandikarc&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=ff4d8d&title_color=ff4d8d&icon_color=a855f7&text_color=ffffff" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=reindiandikarc&layout=compact&langs_count=8&theme=tokyonight&border_color=a855f7&title_color=22d3ee" alt="Top languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=reindiandikarc&show_icons=true&theme=tokyonight&icon_color=ff4d8d&title_color=ff4d8d&border_radius=8" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=reindiandikarc&layout=compact&langs_count=8&theme=tokyonight&icon_color=22d3ee&title_color=22d3ee&border_radius=8" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=reindiandikarc&theme=tokyonight&no-frame=true&no-bg=true" alt="GitHub trophies" />
+  <img src="https://github-profile-trophy.vercel.app/api?username=reindiandikarc&theme=tokyonight&no-frame=false&margin-w=20&margin-h=10&title_color=ff4d8d" alt="GitHub trophies" />
 </p>
 
 <p align="center">
@@ -106,13 +130,13 @@ Rekaman langsung dari bot Itsuki, dibagikan sebagai GIF agar dapat diputar langs
 
 <p align="center">
   <a href="https://github.com/reindiandikarc">
-    <img src="https://img.shields.io/badge/GitHub-reindiandikarc-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub%20-%2022272E?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" />
   </a>
   <a href="https://www.npmjs.com/package/reindiandikarc-baileys">
-    <img src="https://img.shields.io/badge/npm-reindiandikarc--baileys-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm" />
+    <img src="https://img.shields.io/badge/NPM%20-%20cb3837?style=for-the-badge&logo=npm&logoColor=ffffff" alt="npm" />
   </a>
   <a href="https://whatsapp.com/channel/0029VbD2haeEAKWIEMrY2h2s">
-    <img src="https://img.shields.io/badge/-WhatsApp_Channel-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp Channel" />
+    <img src="https://img.shields.io/badge/WhatsApp%20-%2025D366?style=for-the-badge&logo=whatsapp&logoColor=ffffff" alt="WhatsApp" />
   </a>
 </p>
 
