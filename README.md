@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1100&color=FF4D8D&center=true&vCenter=true&width=560&lines=WhatsApp+Bot+Developer;Maintainer+of+REIN+BAILEYS;Node.js+%7C+Multi-Device+API;Vibe+Coding+Enjoyer" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1100&color=FF4D8D&center=true&vCenter=true&width=560&lines=WhatsApp+Bot+Developer;Maintainer+of+REIN+BAILEYS;Node.js+WhatsApp+Library;Building+in+Public" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -14,34 +14,34 @@
 
 ---
 
-## Tentang Saya
+## 👋 Tentang Saya
 
-- Halo! Saya **Rein Andika**, developer pemula dari **Pemalang, Jawa Tengah**
-- Sedang fokus membangun **[REIN BAILEYS](https://github.com/reindiandikarc/reinkabaileys)** — library WhatsApp Web API untuk Node.js, sudah terbit di npm
-- Mengoperasikan bot WhatsApp **Itsuki** yang jalan 24/7 di VPS
-- Suka _vibe coding_, tapi tetap paham alur **input -> process -> output**
-- Saat ini belajar: API design, automasi, dan sistem bot yang scalable
+Halo, saya **Rein Andika**, developer dari **Pemalang, Jawa Tengah**. Saya fokus membangun **[REIN BAILEYS](https://github.com/reindiandikarc/reinkabaileys)**, library WhatsApp Web API untuk Node.js yang sudah dapat diinstal melalui npm.
+
+- Mengoperasikan bot WhatsApp **Itsuki** yang berjalan setiap hari di VPS
+- Senang bereksperimen dengan pemrograman sambil memahami alur data secara utuh
+- Saat ini mendalami desain API, automasi, dan arsitektur bot modern
 
 ---
 
-## Terminal
+## 💻 Terminal
 
 ```bash
 $ whoami
-rein_andika
-$ cat /etc/focus
-WhatsApp Bot Development | Node.js | API & Automation
-$ npm list -g --depth=0
+rein andika
+$ focus
+WhatsApp Bot Development
+Node.js Ecosystem
+API and Automation
+$ npm list -g
 reindiandikarc-baileys@7.0.0-rc13.2
 $ uptime
-bot-itsuki: running 24/7 on VPS
-$ echo "input -> process -> output"
-input -> process -> output
+itsuki bot running on VPS
 ```
 
 ---
 
-## Project Unggulan
+## 🚀 Project Unggulan
 
 <p align="center">
   <a href="https://github.com/reindiandikarc/reinkabaileys">
@@ -55,7 +55,7 @@ input -> process -> output
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,javascript,typescript,git,github,vscode,npm,linux,sqlite,mongodb&theme=dark" alt="Tech stack" />
@@ -63,7 +63,7 @@ input -> process -> output
 
 ---
 
-## Statistik GitHub
+## 📊 Statistik GitHub
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=reindiandikarc&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=ff4d8d&title_color=ff4d8d&icon_color=a855f7&text_color=ffffff" alt="GitHub stats" />
@@ -80,7 +80,7 @@ input -> process -> output
 
 ---
 
-## Kontribusi Saya
+## 🐍 Kontribusi Saya
 
 <p align="center">
   <picture>
@@ -92,7 +92,7 @@ input -> process -> output
 
 ---
 
-## Terhubung Dengan Saya
+## 📬 Terhubung Dengan Saya
 
 <p align="center">
   <a href="https://github.com/reindiandikarc">
@@ -107,7 +107,7 @@ input -> process -> output
 </p>
 
 <p align="center">
-  <i>Thanks for visiting! Bersama REIN BAILEYS, ngoding bot jadi makin seru.</i>
+  <i>Terima kasih sudah berkunjung. Mari membangun bot WhatsApp yang bermanfaat bersama.</i>
 </p>
 
 <p align="center">
