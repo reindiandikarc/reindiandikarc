@@ -41,6 +41,16 @@ itsuki bot running on VPS
 
 ---
 
+## 🎬 Demo
+
+Rekaman langsung dari bot Itsuki, dibagikan sebagai GIF agar dapat diputar langsung di halaman ini.
+
+<p align="center">
+  <img src="assets/demo-itsuki.gif" alt="Demo bot Itsuki" width="520" />
+</p>
+
+---
+
 ## 🚀 Project Unggulan
 
 <p align="center">
