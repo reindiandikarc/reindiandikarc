@@ -126,6 +126,13 @@ npm install reindiandikarc-baileys@rc
 
 ---
 
+---
+
+## 🌐 Situs Saya
+
+- [Japan Club AMGA](https://japanclubamga.cyou) — situs Ekstrakurikuler Bahasa Jepang SMKN 1 Ampelgading
+- [Portofolio Andika Budiyanto](https://andikabudiyanto.cv) — profil, proyek, dan aktivitas saya
+
 ## 📬 Terhubung Dengan Saya
 
 <p align="center">
